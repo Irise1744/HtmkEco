@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546713077856",
+    "project_id": "ecoapp-5c9eb",
+    "storage_bucket": "ecoapp-5c9eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546713077856:android:4e7869a01846989bd95b05",
+        "android_client_info": {
+          "package_name": "com.example.eco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2Cxzi1iqjqNMLqLhdpSvTV2jq16I-uIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
